@@ -225,3 +225,18 @@ console.log(doubledNumbers)
 const marketList = ["Rice", "Beans", "Maize"]
 const addedPrefix = marketList.map((item) => "I will buy:" + item)
 console.log(addedPrefix)
+
+
+let DNA ={
+    gender: "XY",
+    complexion: "Dark"
+}
+
+let offSpring = {
+    ...DNA,
+    name: "Samuel Oyewole",
+    age:30
+}
+
+console.log(offSpring)
+con
